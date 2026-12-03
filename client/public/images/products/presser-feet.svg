@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" fill="none">
+  <rect width="480" height="340" rx="20" fill="#EFF6FF"/>
+  <rect x="100" y="196" width="120" height="34" rx="8" fill="#FFFFFF" stroke="#1E40AF" stroke-width="5"/>
+  <path d="M156 196 V120 H188 V160" stroke="#1D4ED8" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="260" y="196" width="120" height="34" rx="8" fill="#DBEAFE" stroke="#1E40AF" stroke-width="5"/>
+  <path d="M316 196 V120 H348 V160" stroke="#2563EB" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="172" cy="148" r="10" fill="#2563EB"/>
+  <circle cx="332" cy="148" r="10" fill="#1E40AF"/>
+  <text x="240" y="315" text-anchor="middle" fill="#1E3A8A" font-family="sans-serif" font-size="14" font-weight="700">TEFLON &amp; ZIPPER PRESSER FEET</text>
+</svg>
